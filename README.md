@@ -30,6 +30,13 @@
 
 </div>
 
+## 🛠️ Projects
+
+| Project | What it does |
+|---|---|
+| [Handwritten Digit Recognition](https://github.com/MohammedAlbosafi/machine-learning-lab) | Reproducible scikit-learn pipeline for the Digits dataset: baseline, model comparison, tuning, error analysis and a saved final model |
+| [Quick Create](https://github.com/MohammedAlbosafi/quick-create) | macOS menu bar app: press ⌃⌥N, type a name, pick a type, and the file is created in the Finder folder you're viewing |
+
 ## 🔭 Development Roadmap
 
 | Domain | Focus |
